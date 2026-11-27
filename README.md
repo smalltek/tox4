@@ -12,9 +12,9 @@
       
       Interfaces	
       HDMI Output	HDMI(1.4 and 2.0 ) to support maximum 4K@60fps output(HDCP2.2)
-      USB	1*USB 3.0, 1*USB 2.0 Host
+      USB 1*USB 3.0, 1*USB 2.0 Host
       LED Work Light	Support
-      Network	1*RJ45 1000M (1000M Ethernet interface)
+      Network 1*RJ45 1000M (1000M Ethernet interface)
       Power Supply Interface	1*DC USB Type-C
       Remote Control	Remote controller
       Dimensions	9.6*9.6*2.3CM
