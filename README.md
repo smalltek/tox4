@@ -20,7 +20,7 @@
       Dimensions	9.6*9.6*2.3CM
       Net Weight	90g
 
-### Product site
+### Product page
 https://trustonx.com/product-tox4.html
 
 <img width="600" height="600" alt="image" src="https://github.com/user-attachments/assets/033af442-da38-488d-abc0-548b3a3d0de9" />
